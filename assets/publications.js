@@ -2,6 +2,11 @@ const publications = [
   {
     year: 2026,
     type: "under-review",
+    text: `<b>COFA: Complementary Opcode Fault Analysis of AES-NI-Based Ciphers</b>, <b>Myungkyu Lee</b>, Seokhie Hong, HeeSeok Kim. <i>Under review</i>.`
+  },
+  {
+    year: 2026,
+    type: "under-review",
     text: `<b>Revisiting Differential Characteristics of SPECK and CHAM via Extended Quasidifferential Framework</b>, <b>Myungkyu Lee</b>, Yunjae Hwang, Hanbeom Shin, Insung Kim, Sunyeop Kim, Byoungjin Seok, Dongjae Lee, Deukjo Hong, Jaechul Sung, Seokhie Hong. <i>Under review</i>.`
   },
   {
@@ -13,6 +18,11 @@ const publications = [
     year: 2026,
     type: "preprint",
     text: `<a href="https://eprint.iacr.org/2026/340" target="_blank" rel="noopener noreferrer"><b>Improving Neural-Inspired Integral Distinguishers via a Linear-Algebraic Approach</b></a>, Yunjae Hwang, Insung Kim, Sunyeop Kim, <b>Myungkyu Lee</b>, Hanbeom Shin, Deukjo Hong, Seokhie Hong, Dongjae Lee, Jaechul Sung, Byoungjin Seok. <i>Cryptology ePrint Archive</i>, Paper 2026/340.`
+  },
+  {
+    year: 2026,
+    type: "domestic-conference",
+    text: `<b>Exact Characterization of Admissible Key Differences in Integral Key Recovery: A Counterexample to ARKST Completeness and Cipher-Level Verification</b>, <b>Myungkyu Lee</b>, Hanbeom Shin, Donggeun Kwon, Byoungjin Seok, Dongjae Lee, Deukjo Hong, Jaechul Sung, Seokhie Hong. <i>Proceedings of the Conference on Information Security and Cryptography Winter 2026 (CISC-W '26)</i>.`
   },
   {
     year: 2025,
