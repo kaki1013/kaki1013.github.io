@@ -2,6 +2,11 @@ const publications = [
   {
     year: 2026,
     type: "under-review",
+    text: `<b>Comments on “Rotational-XOR Differential Cryptanalysis and an Automatic Framework for AND-RX Ciphers”</b>, <b>Myungkyu Lee</b>, Seokhie Hong, Dongjae Lee. <i>Under review</i>.`
+  },
+  {
+    year: 2026,
+    type: "under-review",
     text: `<b>COFA: Complementary Opcode Fault Analysis of AES-NI-Based Ciphers</b>, <b>Myungkyu Lee</b>, Seokhie Hong, HeeSeok Kim. <i>Under review</i>.`
   },
   {
@@ -12,7 +17,12 @@ const publications = [
   {
     year: 2026,
     type: "preprint",
-    text: `<a href="https://eprint.iacr.org/2026/1633" target="_blank" rel="noopener noreferrer"><b>Rotational-Quasidifferential Framework -- A Geometric Approach to Rotational-XOR Cryptanalysis</b></a>, <b>Myungkyu Lee</b>, Byoungjin Seok, Dongjae Lee, Deukjo Hong, Jaechul Sung, Seokhie Hong. <i>Cryptology ePrint Archive</i>, Paper 2026/1633.`
+    text: `<a href="https://eprint.iacr.org/2026/3079" target="_blank" rel="noopener noreferrer"><b>A Thermodynamic Objective for Differential Search</b></a>, Yunjae Hwang, Sunyeop Kim, <b>Myungkyu Lee</b>, Hanbeom Shin, Deukjo Hong, Seokhie Hong, Donggeun Kwon, Dongjae Lee, Jaechul Sung, Byoungjin Seok. <i>Cryptology ePrint Archive</i>, Paper 2026/3079.`
+  },
+  {
+    year: 2026,
+    type: "preprint",
+    text: `<a href="https://eprint.iacr.org/2026/1633" target="_blank" rel="noopener noreferrer"><b>Rotational-Quasidifferential Framework -- A Geometric Approach to Rotational-XOR Cryptanalysis</b></a>, <b>Myungkyu Lee</b>, Byoungjin Seok, Dongjae Lee, Deukjo Hong, Jaechul Sung, Seokhie Hong. <i>Cryptology ePrint Archive</i>, Paper 2026/1633. <i>Under review</i>.`
   },
   {
     year: 2026,
